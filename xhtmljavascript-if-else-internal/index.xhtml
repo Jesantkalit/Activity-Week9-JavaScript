@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>JavaScript Internal - If Else</title>
+    <script type="text/javascript">
+        var umur = prompt("Masukkan umur Anda:");
+        var jenisKelamin = prompt("Masukkan jenis kelamin Anda (M/F):");
+
+        if (jenisKelamin == "M") {
+            if (umur >= 17) {
+                alert("Anda adalah pria dewasa.");
+            } else {
+                alert("Anda adalah remaja pria.");
+            }
+        } else if (jenisKelamin == "F") {
+            if (umur >= 17) {
+                alert("Anda adalah wanita dewasa.");
+            } else {
+                alert("Anda adalah remaja wanita.");
+            }
+        } else {
+            alert("Jenis kelamin tidak dikenali.");
+        }
+    </script>
+</head>
+<body>
+    <h2>Contoh JavaScript Internal</h2>
+</body>
+</html>

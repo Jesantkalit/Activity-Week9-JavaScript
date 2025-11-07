@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Form Validation</title>
+    <script type="text/javascript">
+        function validateForm() {
+            var name = document.forms["myForm"]["name"].value;
+            var email = document.forms["myForm"]["email"].value;
+            var message = document.forms["myForm"]["message"].value;
+
+            if (name == "" || email == "" || message == "") {
+                alert("Semua field harus diisi!");
+                return false; // menghentikan pengiriman form
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>Form Validation Internal</h2>
+    <form name="myForm" onsubmit="return validateForm()">
+        <label>Nama:</label><br/>
+        <input type="text" name="name"/><br/><br/>
+
+        <label>Email:</label><br/>
+        <input type="text" name="email"/><br/><br/>
+
+        <label>Pesan:</label><br/>
+        <textarea name="message"></textarea><br/><br/>
+
+        <input type="submit" value="Send"/>
+    </form>
+</body>
+</html>
